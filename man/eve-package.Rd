@@ -34,6 +34,8 @@
 	       Fowlkes and Mallows index, the F1-score and the area
 	       under the ROC curve, for a binary problem.\cr
 	       eve.acc(): \tab The function computes the accuracy.\cr
+	       eve.eva(): \tab This function computes the eigenvalues
+	       everage measure associated with a confusion matrix.\cr
 	       eve.nmi(): \tab This function computes the normalized
 	       mutual information value.\cr
 	       eve.mcc(): \tab This function computes the Matthews

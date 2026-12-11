@@ -4,7 +4,7 @@
 \title{Return the bounds matrix B}
 
 \description{This function returns the matrix B
-  allowing to compute the EVE measure eigenvalues.}
+  allowing to compute the EVE eigenvalues measure.}
 
 \usage{eve.bmat(mmat)}
 

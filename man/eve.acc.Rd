@@ -4,7 +4,7 @@
 \title{Accuracy calculation}
 
 \description{This function computes the accuracy for a binary
-or amulticlass confusion matrix.}
+or a multiclass confusion matrix.}
 
 \usage{eve.acc(mmat)}
 
